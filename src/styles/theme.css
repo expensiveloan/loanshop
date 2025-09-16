@@ -1,0 +1,63 @@
+body {
+    background-color: #000000;
+    color: #FFD700;
+    font-family: 'Arial', sans-serif;
+}
+
+header {
+    background-color: #FFD700;
+    padding: 20px;
+    text-align: center;
+}
+
+footer {
+    background-color: #FFD700;
+    padding: 10px;
+    text-align: center;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.product-card {
+    background-color: #1a1a1a;
+    border: 1px solid #FFD700;
+    border-radius: 5px;
+    padding: 15px;
+    margin: 10px;
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+}
+
+.button {
+    background-color: #FFD700;
+    color: #000000;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #e6be00;
+}
+
+.contact-page {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.contact-page a {
+    color: #FFD700;
+    text-decoration: none;
+}
+
+.contact-page a:hover {
+    text-decoration: underline;
+}

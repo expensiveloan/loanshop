@@ -1,0 +1,33 @@
+{
+  "name": "loanshop",
+  "version": "1.0.0",
+  "description": "A web application for purchasing items with various payment options.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "keywords": [
+    "loan",
+    "shop",
+    "ecommerce",
+    "payment",
+    "paypal",
+    "stripe",
+    "googlepay"
+  ],
+  "author": "expensiveloans",
+  "license": "MIT",
+  "dependencies": {
+    "next": "^12.0.0",
+    "react": "^17.0.0",
+    "react-dom": "^17.0.0",
+    "stripe": "^8.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.0.0",
+    "eslint": "^7.0.0",
+    "eslint-config-next": "^11.0.0"
+  }
+}
